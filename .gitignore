@@ -1,0 +1,6 @@
+node_modules/
+.env
+deployment-sepolia.json
+deployment-redbelly.json
+cache/
+artifacts/
